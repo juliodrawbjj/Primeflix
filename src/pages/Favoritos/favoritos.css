@@ -1,0 +1,55 @@
+.meus-filmes{
+    padding: 15px 0;
+    text-align: center;
+    
+    
+    
+}
+
+.meus-filmes h1{
+    margin-bottom: 14px;
+}
+
+.meus-filmes span{
+    font-size: 18px;
+}
+
+.meus-filmes ul{
+    width: 720px;
+}
+
+.meus-filmes ul li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.meus-filmes div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.meus-filmes div a{
+    text-decoration: none;
+    color: #116feb;
+}
+
+.excluir{
+    background-color: rgb(197, 197, 197);
+    border: none;
+    padding: 4px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.excluir:hover{
+    background-color: rgb(218, 70, 70);
+    color: white;
+    transform: scale(1.2);
+}
